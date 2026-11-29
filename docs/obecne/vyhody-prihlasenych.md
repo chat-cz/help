@@ -2,6 +2,7 @@
 
 Přihlášením získáte hodně výhod, např.:
 
+* můžete si psát soukromě (šept)
 * váš nick vám nikdo nevezme – jak si ho jednou vyberete, tak už se na něj nikdo jiný nepřihlásí.
 * delší nick – není limit na 8 znaků
 * vzkazy – můžete posílat a dostávat vzkazy i když nejste online.
